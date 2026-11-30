@@ -56,11 +56,3 @@ from the project root, run the regression suite for combat, gesture detection, o
 ```bash
 npm test 
 ```
-
-to run lint, unused-code checks, the production build, and the regression suite together: 
-
-```bash
-npm run verify 
-```
-
-[release checks and known limits](docs/release-readiness.md) · [online party setup](docs/online-parties.md) · [deploy the trained opponent](docs/deploy-ai-render.md)

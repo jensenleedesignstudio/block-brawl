@@ -2,7 +2,7 @@
 
 > step into the ring and throw a punch wth your webcam or keyboard
 
-https://github.com/jensenleedesignstudio/block-brawl/issues/1#issue-6702942693
+https://github.com/user-attachments/assets/37bdbc51-20f7-4d8c-af9e-bfdd6cce60f5
 
 [play block brawl live →](https://block-brawl-ecru.vercel.app/)
 

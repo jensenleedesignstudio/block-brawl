@@ -48,3 +48,19 @@ open [the local game](http://localhost:5173). to try multiplayer on one computer
 for webcam play, select **Motion controls**, allow camera access, and stand far enough back for both wrists, elbows, shoulders, and hips to fit in the frame. hold a relaxed guard while the game calibrates.
 
 for **VS CPU**, set up the Python environment and compatible checkpoint using the [opponent setup guide](training/README.md). run `npm run ml:serve` in a second terminal and wait for the game to show the opponent is connected.
+
+## 🧪 testing
+
+from the project root, run the regression suite for combat, gesture detection, online parties, and more: 
+
+```bash
+npm test 
+```
+
+to run lint, unused-code checks, the production build, and the regression suite together: 
+
+```bash
+npm run verify 
+```
+
+[release checks and known limits](docs/release-readiness.md) · [online party setup](docs/online-parties.md) · [deploy the trained opponent](docs/deploy-ai-render.md)

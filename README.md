@@ -22,3 +22,23 @@ https://github.com/jensenleedesignstudio/block-brawl/issues/1#issue-6702942693
 1. **movement → boxing input** — after you calibrate your stance, MediaPipe tracks your joints in the browser. extending your arm quickly triggers a punch. bringing it back to guard gets that hand ready for the next one.
 2. **input → fight** — the combat engine checks timing, range, and guard on each hit. raise your guard just before impact for a perfect block that briefly dazes your opponent.
 3. **opponent → response** — in solo mode, a Python service runs the trained boxing policy. in online matches, a Socket.IO server resolves both players’ moves and sends the fight state to their browsers.
+
+## 🚀 local setup
+
+you’ll need Git, Node.js 22.12 or newer, and npm.
+
+### 1. clone the game
+
+```bash
+git clone https://github.com/jensenleedesignstudio/block-brawl.git
+cd block-brawl
+```
+
+### 2. start the game and multiplayer server 
+
+``` bash 
+npm ci
+npm run dev
+```
+
+open [the local game](http://localhost:5173). to try multiplayer on one computer, open it in two tabs, choose **Online** and keyboard controls in each, then create a party in one tab and join from the other.

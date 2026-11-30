@@ -42,3 +42,9 @@ npm run dev
 ```
 
 open [the local game](http://localhost:5173). to try multiplayer on one computer, open it in two tabs, choose **Online** and keyboard controls in each, then create a party in one tab and join from the other.
+
+### 3. choose your controls and opponents
+
+for webcam play, select **Motion controls**, allow camera access, and stand far enough back for both wrists, elbows, shoulders, and hips to fit in the frame. hold a relaxed guard while the game calibrates.
+
+for **VS CPU**, set up the Python environment and compatible checkpoint using the [opponent setup guide](training/README.md). run `npm run ml:serve` in a second terminal and wait for the game to show the opponent is connected.
